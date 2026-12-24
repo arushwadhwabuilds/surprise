@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 38px;
+    letter-spacing: 10px;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+input {
+    margin-bottom: 30px;
+    color: white;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    background: #000;
+}
